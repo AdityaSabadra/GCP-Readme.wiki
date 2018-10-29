@@ -41,3 +41,6 @@ https://github.com/spring-cloud/spring-cloud-gcp/blob/master/spring-cloud-gcp-sa
 
 Using Cloud Datastore appengine
 https://cloud.google.com/java/getting-started-appengine-standard/using-cloud-datastore
+
+Web Development 
+https://docs.microsoft.com/en-us/windows/uwp/get-started/get-started-tutorial-fullstack-web-app
