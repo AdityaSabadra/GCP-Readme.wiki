@@ -51,3 +51,6 @@ https://stormpath.com/blog/crud-application-react-spring-boot-user-authenticatio
 
 https://www.javainuse.com/spring/SpringBoot_HelloWorld
 
+https://cloud.google.com/sql/docs/mysql/admin-api/libraries
+
+https://cloud.google.com/appengine/docs/standard/java/memcache/
