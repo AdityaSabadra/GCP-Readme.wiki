@@ -54,3 +54,8 @@ https://www.javainuse.com/spring/SpringBoot_HelloWorld
 https://cloud.google.com/sql/docs/mysql/admin-api/libraries
 
 https://cloud.google.com/appengine/docs/standard/java/memcache/
+
+https://developer.okta.com/blog/2018/07/19/simple-crud-react-and-spring-boot
+
+https://www.mkyong.com/spring-boot/spring-boot-ajax-example/
+
