@@ -48,3 +48,6 @@ https://docs.microsoft.com/en-us/windows/uwp/get-started/get-started-tutorial-fu
 https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data
 
 https://stormpath.com/blog/crud-application-react-spring-boot-user-authentication
+
+https://www.javainuse.com/spring/SpringBoot_HelloWorld
+
